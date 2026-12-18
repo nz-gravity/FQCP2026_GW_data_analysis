@@ -524,7 +524,7 @@ second differences,</p>
 -\log p(\beta\mid I)= -\log\mathcal L
 +\frac{\lambda}{2}\lVert D_2\beta\rVert^2 + \mathrm{constant}.
 \]</div>
-<p><img alt="A penalised spline built from weighted basis functions" src="https://raw.githubusercontent.com/nz-gravity/FQCP2026_GW_data_analysis/assets/pspline_explainer.gif" /></p>
+<p><img alt="A penalised spline built from weighted basis functions" src="../_images/course/pspline_explainer.gif" /></p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">n_frequency</span> <span class="o">=</span> <span class="mi">1200</span>
@@ -566,7 +566,7 @@ second differences,</p>
 </div>
 <details>
 <summary><i>Expected output &mdash; open this if your cell has not run yet</i></summary>
-<img src="https://raw.githubusercontent.com/nz-gravity/FQCP2026_GW_data_analysis/assets/expected/lisa-pspline-periodogram.png" alt="expected output: lisa-pspline-periodogram" style="max-width:100%">
+<img src="../_images/course/expected/lisa-pspline-periodogram.png" alt="expected output: lisa-pspline-periodogram" style="max-width:100%">
 </details></section>
 <section id="fit-the-penalised-whittle-objective">
 <h2>2. Fit the penalised Whittle objective<a class="headerlink" href="#fit-the-penalised-whittle-objective" title="Link to this heading">#</a></h2>
@@ -622,7 +622,7 @@ arbitrary moving-window width.</p>
 </div>
 <details>
 <summary><i>Expected output &mdash; open this if your cell has not run yet</i></summary>
-<img src="https://raw.githubusercontent.com/nz-gravity/FQCP2026_GW_data_analysis/assets/expected/lisa-pspline-fit.png" alt="expected output: lisa-pspline-fit" style="max-width:100%">
+<img src="../_images/course/expected/lisa-pspline-fit.png" alt="expected output: lisa-pspline-fit" style="max-width:100%">
 </details></section>
 <section id="check-the-implied-whitening">
 <h2>3. Check the implied whitening<a class="headerlink" href="#check-the-implied-whitening" title="Link to this heading">#</a></h2>
@@ -660,7 +660,7 @@ check, not proof that the physical noise components are identifiable.</p>
 </div>
 <details>
 <summary><i>Expected output &mdash; open this if your cell has not run yet</i></summary>
-<img src="https://raw.githubusercontent.com/nz-gravity/FQCP2026_GW_data_analysis/assets/expected/lisa-pspline-whitening.png" alt="expected output: lisa-pspline-whitening" style="max-width:100%">
+<img src="../_images/course/expected/lisa-pspline-whitening.png" alt="expected output: lisa-pspline-whitening" style="max-width:100%">
 </details><section id="question">
 <h3>Question<a class="headerlink" href="#question" title="Link to this heading">#</a></h3>
 <p>Refit with penalties 2, 80, and 5000. Which fit follows periodogram spikes, and which erases the broad bump near 3 mHz?</p>
